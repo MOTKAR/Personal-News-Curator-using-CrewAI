@@ -1,0 +1,60 @@
+# Personal News Curator using CrewAI - Requirements
+# Python 3.8+
+
+# Core AI/ML Framework
+crewai>=0.28.0
+crewai-tools>=0.4.0
+
+# LLM Integration
+google-generativeai>=0.3.0
+
+# Web Framework
+streamlit>=1.28.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# Dependencies
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+pydantic-core>=2.0.0
+
+# API & HTTP
+requests>=2.31.0
+httpx>=0.24.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Serialization
+pyyaml>=6.0
+toml>=0.10.2
+
+# Utilities
+click>=8.1.0
+rich>=13.5.0
+typer>=0.9.0
+
+# Async Support
+asyncio
+aiohttp>=3.8.0
+
+# LLM Dependencies
+langchain-core>=0.1.0
+langchain>=0.1.0
+langchain-google-genai>=0.0.1
+
+# Web Scraping (Optional but included for scrape_tool)
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Logging & Monitoring
+python-dotenv>=1.0.0
+
+# Development & Testing (Optional - uncomment if needed)
+# pytest>=7.4.0
+# pytest-asyncio>=0.21.0
+# black>=23.0.0
+# flake8>=6.0.0
+# mypy>=1.5.0
